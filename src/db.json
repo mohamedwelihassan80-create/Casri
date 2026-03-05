@@ -1,0 +1,11 @@
+{
+  "products": [
+    { "id": 1, "name": "Perfume", "price": 2500, "image": "/assets/images/perfume.png" },
+    { "id": 2, "name": "Man Shirt", "price": 4000, "image": "/assets/images/man.png" },
+    { "id": 3, "name": "Anti-Serum", "price": 500, "image": "/assets/images/woman.png" }
+    {"id" :4,  "name": "Shower Gels", "price":2000, "image": "/assets/images/Shower Gels.png" }
+  ],
+  "cart": [],
+  "orders": [],
+  "users": []
+}
